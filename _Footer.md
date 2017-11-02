@@ -1,2 +1,2 @@
-Amarido Lacerda
+Auth: Amarido Lacerda <br>
 Kleberson Toro
